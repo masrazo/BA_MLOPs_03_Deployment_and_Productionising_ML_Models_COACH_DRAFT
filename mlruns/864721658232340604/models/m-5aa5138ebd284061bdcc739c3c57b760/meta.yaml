@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/MiguelAngelSanchezRa/Python%20Sandbox/Corporate%20training/BA_MLOPs_03_Deployment_and_Productionising_ML_Models_COACH/mlruns/864721658232340604/models/m-5aa5138ebd284061bdcc739c3c57b760/artifacts
+creation_timestamp: 1755168473145
+experiment_id: '864721658232340604'
+last_updated_timestamp: 1755168480312
+model_id: m-5aa5138ebd284061bdcc739c3c57b760
+model_type: null
+name: model
+source_run_id: 6f884046dcaa4a0aac8bb50f947d79ad
+status: 2
+status_message: null

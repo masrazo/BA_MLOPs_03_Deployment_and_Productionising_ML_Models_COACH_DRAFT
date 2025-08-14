@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/MiguelAngelSanchezRa/Python%20Sandbox/Corporate%20training/BA_MLOPs_03_Deployment_and_Productionising_ML_Models_COACH/mlruns/864721658232340604/74abf01cfd4242599d0fda0fcb532d15/artifacts
+end_time: 1755168471258
+entry_point_name: ''
+experiment_id: '864721658232340604'
+lifecycle_stage: active
+run_id: 74abf01cfd4242599d0fda0fcb532d15
+run_name: Logistic Regression_CV_Run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755168464074
+status: 3
+tags: []
+user_id: MiguelAngelSanchezRa
